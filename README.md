@@ -6,7 +6,7 @@ It is installable as a Progressive Web App (PWA).
 
 Final project for **420-207-TV — iOS Mobile Application 2** (Fall 2026).
 
-**Live URL:** _add the deployed address here_
+**Live URL:** https://precision-pro-studio.lovable.app
 
 <p>
   <img src="docs/screenshot-search.png" alt="Search screen with results for Montreal" width="240" />
@@ -51,8 +51,8 @@ Every request goes through `src/hooks/useFetch.ts`, which calls `fetch` with
 You need [Node.js](https://nodejs.org/) 20 or newer.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+git clone https://github.com/Karan-stack-Enligne/precision-pro-studio.git
+cd precision-pro-studio
 npm install
 npm run dev
 ```
